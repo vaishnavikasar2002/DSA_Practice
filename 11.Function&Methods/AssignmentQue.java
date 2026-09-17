@@ -3,19 +3,19 @@ public class AssignmentQue {
     
 // Q1 Write a Java method to compute the averageof three numbers..
 
-    public static int num(int a, int b, int c){
-        int avg = (a+b+c)/3;
-        return avg;
-    }
+    // public static int num(int a, int b, int c){
+    //     int avg = (a+b+c)/3;
+    //     return avg;
+    // }
 
-    public static void main(String[] args) {
-        int a = 20;
-        int b = 5;
-        int c =2;
+    // public static void main(String[] args) {
+    //     int a = 20;
+    //     int b = 5;
+    //     int c =2;
 
-        int avg = num(a,b,c);
-        System.out.println(avg);
-    }
+    //     int avg = num(a,b,c);
+    //     System.out.println(avg);
+    // }
 
 //--------------------------------------------------------------------------------------------------
 

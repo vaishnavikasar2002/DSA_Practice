@@ -10,7 +10,7 @@ public static void main(String args[]) {
     int b=5;
     int prod = multiply(a,b);
     System.out.println ("a * b = "+prod);
-    prod = multiply(14,2);//(14,2 type kele tar 14 ahe ani 2 b)
+    prod = multiply(14,2);//(14,2 type kele tar 14 a ahe ani 2 b)
     System.out.println ("a * b = "+prod);
     }
 

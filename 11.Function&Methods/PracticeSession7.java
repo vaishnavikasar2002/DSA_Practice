@@ -1,8 +1,7 @@
-import java.util.Scanner;
-
 public class PracticeSession7 {
     
-    //QS 1
+// Assignment QS 2
+
     // public static boolean isEven(int n){
     //     if(n%2==1)
     //         return false; //odd no
@@ -10,20 +9,17 @@ public class PracticeSession7 {
     //         return true; //even no 
     // }
 
-    // public static void main(String[] args) {
-    //     Scanner sc = new Scanner(System.in);
+    // public static void main(String[] args) {;
 
-    //     int n = sc.nextInt();
-
-    //     boolean result = isEven(n); //true
+    //     boolean result = isEven(40); //true
 
     //     System.out.println(result);
-    //     sc.close();
     // }
 
 // ----------------------------------------------------------------------------------
     
-    // //QS 2 sum of digits of number ex 517 = 13
+//QS 3 sum of digits of number ex 517 = 13
+    
     //  public static int sumOfDigits(int n){
     //     int sum = 0;
     //     while(n > 0) {
@@ -47,32 +43,35 @@ public class PracticeSession7 {
 
 // -------------------------------------------------------------------------------------------------------------------------------
     
-    //QS 3 how to get reverse digits of number ex 517 = 715
+//Assignment QS3 how to get reverse digits of number ex 517 = 715
 
     //  public static int sumOfReverse(int n){
     //     int rev = 0;
     //     while(n>0) {
-    //         int digit = n%10;
-    //         rev=rev*10+digit;
-    //         n=n/10;
+    //         int lastDigit = n%10;
+    //         rev=rev*10+lastDigit;
+    //         n=n/10;//delete last digit
     //     }
     //     return rev;   
     // }
     
+    // public static boolean checkPallindrome(int num){
+    //     int reversedNum= sumOfReverse(num);
+
+    //     if(reversedNum == num){
+    //          return true;
+    //     }else {
+    //         return false;
+    //     }
+    // }
     // public static void main(String[] args) {
-    //     Scanner sc = new Scanner(System.in);
-
-    //     int n = sc.nextInt();
-
-    //     int rev = sumOfReverse(n);
-
-    //     System.out.println(rev);
-    //     sc.close(); 
+    //     boolean ans = checkPallindrome(121);
+    //     System.out.println(ans); 
     // }
 
 // -------------------------------------------------------------------------------------------------------------------------------
 
-    //QS4 check palindrome number ex 121 = palindrome , 123 = not palindrome
+//QS check palindrome number ex 121 = palindrome , 123 = not palindrome
    
     //   public static int sumOfReverse(int n){
     //     int rev = 0;
@@ -99,32 +98,23 @@ public class PracticeSession7 {
     //     sc.close(); 
     // }
 
-// -------------------------------------------------------------------------------------------------------------------------------
+// ------------------------------------------------------------------------------------------------------------------------------
 
-    //Qs5 check prime number n=7 count 2 yeil bec 1,2,3,4,5,6,7 madhe 1 n 7 ne divisible ahe (divisible means remainder 0)
-
-    public static void isPrimeNum(int n){
-        int count=0;
-        for(int i=1;i<=n;i++){
-            if (n%i==0) 
-            count++;
-            }
-            if(count==2){
-                System.out.println("Prime Number");
-            }else{
-                System.out.println("Not Prime Number");
-            }
+// Assignment Q5
+    public static int lastDigit(int n) {
+        int sum =0;
+        while ( n > 0) {
+            int lastDigit = n % 10; //last digit
+            n = n / 10; //delete last digit
+            sum = sum +  lastDigit;// add this digit to sum
         }
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        
-        int n = sc.nextInt();
-
-        isPrimeNum(n);
-     
-        sc.close(); 
+        return sum;
     }
 
+    public static void main(String[] args) {
 
+        int ans = lastDigit(1234);
+        System.out.println(ans); 
+
+    }
 }

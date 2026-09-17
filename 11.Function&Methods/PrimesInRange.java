@@ -14,7 +14,7 @@ public class PrimesInRange {
         
         for(int i=2; i<=n; i++) {
             if(isPrime(i)) { //true
-                System.out.print(i+" ");
+                System.out.print(i+" ");//print number
             }    
         }
         System.out.println();
