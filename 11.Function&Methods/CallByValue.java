@@ -36,9 +36,6 @@ public class CallByValue{
         int a = 5;
         int b = 10;
         swap(a,b); //function call
-
-        
-
         
     }
 }
